@@ -1,6 +1,7 @@
-# Google API Configuration
-# Este arquivo contém credenciais sensíveis e não deve ser commitado
+# API Configurations
+# Estes arquivos contêm credenciais sensíveis e não devem ser commitados
 config.js
+firebase-config.js
 
 # Node modules (se houver)
 node_modules/

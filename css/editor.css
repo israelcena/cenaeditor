@@ -548,3 +548,250 @@ h1 {
         justify-content: flex-end;
     }
 }
+
+/* User Header */
+.user-header {
+    background: #f8f9fa;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid #667eea;
+}
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 600;
+    color: #333;
+}
+
+.user-plan {
+    font-size: 0.875rem;
+    padding: 2px 8px;
+    border-radius: 12px;
+    display: inline-block;
+    width: fit-content;
+}
+
+.user-plan.vip {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    color: #856404;
+    font-weight: 700;
+}
+
+.user-plan.free {
+    background: #e0e0e0;
+    color: #666;
+}
+
+.user-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn-upgrade {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    color: #856404;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-upgrade:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.btn-logout {
+    background: #6c757d;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-logout:hover {
+    background: #5a6268;
+}
+
+.vip-badge {
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    color: #856404;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+/* VIP Message */
+.vip-message {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.vip-icon {
+    font-size: 1.5rem;
+}
+
+.vip-message a {
+    color: #667eea;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.vip-only {
+    opacity: 0.7;
+    cursor: not-allowed !important;
+}
+
+/* Upgrade Modal */
+.upgrade-modal {
+    animation: fadeIn 0.3s;
+}
+
+.upgrade-content {
+    max-width: 600px;
+}
+
+.upgrade-body {
+    padding: 2rem;
+}
+
+.upgrade-hero {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.upgrade-hero h3 {
+    font-size: 1.75rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.upgrade-price {
+    font-size: 1.25rem;
+    color: #666;
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #667eea;
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.upgrade-features {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.upgrade-features h4 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.upgrade-features ul {
+    list-style: none;
+}
+
+.upgrade-features li {
+    padding: 0.75rem 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #555;
+}
+
+.upgrade-features .check {
+    color: #28a745;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.upgrade-cta {
+    text-align: center;
+}
+
+.btn-subscribe {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.125rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+.btn-subscribe:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+}
+
+.upgrade-note {
+    margin-top: 1rem;
+    color: #666;
+    font-size: 0.875rem;
+}
+
+/* Responsive Updates */
+@media (max-width: 768px) {
+    .user-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .user-actions {
+        width: 100%;
+    }
+
+    .btn-upgrade,
+    .btn-logout {
+        flex: 1;
+    }
+
+    .upgrade-hero h3 {
+        font-size: 1.5rem;
+    }
+
+    .price {
+        font-size: 2.5rem;
+    }
+}
